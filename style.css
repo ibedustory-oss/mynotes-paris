@@ -113,6 +113,21 @@ img{max-width:100%}
 .foot .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;font-size:14px;font-weight:500}
 .foot nav{display:flex;flex-wrap:wrap;gap:6px 18px}
 .prose{max-width:36em}
+.ah1{font-size:min(6cqw,64px);max-width:20em}
+.art{max-width:46em}
+.art h2{font-size:26px;line-height:1.3;margin:52px 0 14px}
+.art p{margin:0 0 16px}
+.art ul{margin:0 0 16px;padding-left:1.2em}
+.art li{margin:0 0 6px}
+.art a{text-decoration:underline;text-underline-offset:3px}
+.art .sheet{margin:20px 0 8px}
+.art .sheet td.nm{font-weight:700}
+.art .by{font-size:14px;font-weight:500;color:#4D4D4D;margin:16px 0 40px}
+.alist{list-style:none;margin:0;padding:0;max-width:46em}
+.alist li{padding:22px 0;border-bottom:1px solid #DEDEDC}
+.alist a{font-size:22px;font-weight:700;line-height:1.35;display:block}
+.alist p{margin:6px 0 0}
+.alist time{font-size:14px;color:#4D4D4D}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.pick{display:none}}
 @container (max-width:760px){
   .hero{min-height:0}
@@ -129,6 +144,7 @@ img{max-width:100%}
   .pair{grid-template-columns:minmax(0,1fr);gap:44px}
   .say{font-size:9cqw}
   .next{font-size:17cqw}
+  .ah1{font-size:9.6cqw}
   .bh .art{position:static;display:block;width:46cqw;margin:24px 0 0 auto}
   .bh.tall{min-height:0}
   .bh.tall .answer{max-width:none}
