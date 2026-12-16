@@ -2,7 +2,7 @@
 
 https://mynotes.paris
 
-파리에서 직접 먹어 본 한식당의 주소, 가격, 가까운 역. 아직 안 가 본 곳은 가게가 공개한 정보만. 한국어, English, Français.
+파리 한식당의 주소, 가격, 가까운 역. 가게에서 광고비를 받지 않고 소개한다. 한국어, English, Français.
 
 - 에펠탑 근처 한식당: https://mynotes.paris/eiffel/
 - 파리 15구 한식당: https://mynotes.paris/15gu/
