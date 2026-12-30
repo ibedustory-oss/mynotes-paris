@@ -215,6 +215,42 @@ html:has(.shorts){scroll-snap-type:y proximity}
 .drow .dmini .p{margin-top:8px;padding-top:0;color:#fff}
 .series{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:#fff;border-radius:16px;padding:14px 18px;margin:0 0 32px;font-size:15px;font-weight:700}
 .series b{color:#2B4F80}
+.finder{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px 16px;background:#fff;border-radius:22px;padding:22px}
+.finder label{display:block;font-size:14px;font-weight:700;color:#4D4D4D;min-width:0}
+.finder select{display:block;width:100%;margin-top:6px;padding:12px 34px 12px 14px;font:inherit;font-size:16px;font-weight:700;color:#171717;background:#F7F7F5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23171717' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;border:1.5px solid #171717;border-radius:12px;appearance:none;-webkit-appearance:none;text-overflow:ellipsis}
+.fbtn{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}
+.fbtn button{font:inherit;font-weight:700;font-size:16px;padding:12px 22px;border-radius:999px;border:1.5px solid #171717;background:#171717;color:#fff;cursor:pointer}
+.fbtn button.soft{background:transparent;color:#171717}
+.finder select:focus-visible,.fbtn button:focus-visible{outline:3px solid #2B4F80;outline-offset:2px}
+.fcount{margin:26px 0 6px;font-weight:800;font-size:19px}
+.flist{list-style:none;margin:0;padding:0}
+.flist li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:6px 32px;padding:20px 0;border-bottom:1px solid #DEDEDC;align-items:start}
+.flist li[hidden]{display:none}
+.fn{display:inline-block;font-size:28px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.fa,.fh{display:block;margin-top:5px;font-size:15px;color:#4D4D4D}
+.fh{color:#171717;font-weight:700}
+.fz{display:block;margin-top:8px;font-size:16px;line-height:1.5;max-width:34em}
+.fz[hidden]{display:none}
+.fv{display:inline-block;font-size:21px;font-weight:800;background:#FFF0A0;border-radius:8px;padding:2px 10px}
+.fv:empty{display:none}
+.fs{display:block;font-size:15px;line-height:1.5}
+.fs[hidden]{display:none}
+.fp small{display:block;margin-top:4px;font-size:13px;color:#4D4D4D}
+.ptab td a{text-decoration:underline;text-underline-offset:3px}
+.cmp,.nearby{list-style:none;margin:0;padding:0}
+.cmp li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:14px 0;border-bottom:1px solid #DEDEDC}
+.cn{font-weight:700}
+.cn a{text-decoration:underline;text-underline-offset:3px}
+.cp{font-weight:800;text-align:right}
+.cw{grid-column:1/-1;font-size:14px;color:#4D4D4D}
+.strip{grid-column:1/-1;position:relative;display:block;height:16px;margin:4px 7px 0}
+.strip::before{content:"";position:absolute;left:-7px;right:-7px;top:7px;height:2px;background:#CFCFCB}
+.strip i,.strip b{position:absolute;top:50%;border-radius:50%;transform:translate(-50%,-50%)}
+.strip i{width:7px;height:7px;background:#A9A9A4}
+.strip b{width:15px;height:15px;background:#2B4F80}
+.nearby li{padding:14px 0;border-bottom:1px solid #DEDEDC}
+.nearby a{font-weight:700;font-size:19px;text-decoration:underline;text-underline-offset:3px}
+.nearby span{display:block;margin-top:3px;font-size:15px;color:#4D4D4D}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.pick{display:none}}
 @container (max-width:760px){
   .hero{min-height:0}
@@ -247,10 +283,16 @@ html:has(.shorts){scroll-snap-type:y proximity}
   .bh .art{position:static;display:block;width:46cqw;margin:24px 0 0 auto}
   .bh.tall{min-height:0}
   .bh.tall .answer{max-width:none}
+  .finder{grid-template-columns:repeat(2,minmax(0,1fr));padding:16px;margin:0 -8px}
+  .fdiet{grid-column:1/-1}
+  .finder select{padding:11px 28px 11px 11px;background-position:right 10px center}
+  .dchips.all{flex-wrap:wrap;overflow:visible;margin-left:0;margin-right:0;padding:0}
+  .flist li{grid-template-columns:minmax(0,1fr)}
+  .fn{font-size:25px}
   .sheet thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .sheet,.sheet tbody{display:block}
   .sheet tr{display:block;padding:16px 0;border-bottom:1px solid #DEDEDC}
   .sheet td{display:flex;gap:12px;padding:3px 0;border:0}
   .sheet td.nm{display:block;padding-bottom:6px}
-  .sheet td[data-k]::before{content:attr(data-k);flex:none;width:5.4em;color:#4D4D4D}
+  .sheet td[data-k]::before{content:attr(data-k);flex:none;width:7.6em;color:#4D4D4D}
 }
